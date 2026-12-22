@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img src="assets/banner-dark.svg" alt="Kataksha, Computer Science with Data Science student" width="100%">
+  <img src="banner-dark.svg" alt="Kataksha, Computer Science with Data Science student" width="100%">
 </picture>
 
 <p>I’m a student building my skills in advanced Python, SQL and Power BI,<br>and turning raw data into charts people can read.</p>
